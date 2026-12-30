@@ -469,16 +469,16 @@ export default function App() {
               className="rounded-xl border border-white/10 bg-black/40 px-3 py-2 text-sm hover:border-amber-400/60 hover:bg-amber-400/10 transition-colors active:scale-95">💡 Indice</button>
             <button onClick={doShuffle} title="Mélanger les tuiles (−10 pts)"
               className="rounded-xl border border-white/10 bg-black/40 px-3 py-2 text-sm hover:border-amber-400/60 hover:bg-amber-400/10 transition-colors active:scale-95">🔀 Mélanger</button>
-            <button onClick={doUndo} disabled={undoStack.length === 0} title="Annuler le dernier coup"
-              className="rounded-xl border border-white/10 bg-black/40 px-3 py-2 text-sm hover:border-amber-400/60 transition-colors active:scale-95 disabled:opacity-30">↩</button>
-            <button onClick={() => setShowFree(v => !v)} title="Surligner les tuiles libres"
-              className={`rounded-xl border px-3 py-2 text-sm transition-colors active:scale-95 ${showFree ? 'border-emerald-400/60 bg-emerald-400/10 text-emerald-300' : 'border-white/10 bg-black/40'}`}>👁</button>
-            <button onClick={toggleMusic} title="Musique"
-              className={`rounded-xl border px-3 py-2 text-sm transition-colors active:scale-95 ${musicOn ? 'border-amber-400/40 bg-amber-400/10' : 'border-white/10 bg-black/40 opacity-50'}`}>🎵</button>
-            <button onClick={toggleSfx} title="Effets sonores"
-              className={`rounded-xl border px-3 py-2 text-sm transition-colors active:scale-95 ${sfxOn ? 'border-amber-400/40 bg-amber-400/10' : 'border-white/10 bg-black/40 opacity-50'}`}>🔊</button>
-            <button onClick={toggleFullscreen} title="Plein écran"
-              className="rounded-xl border border-white/10 bg-black/40 px-3 py-2 text-sm hover:border-amber-400/50 transition-colors active:scale-95">⛶</button>
+            <button onClick={doUndo} disabled={undoStack.length === 0} title="Annuler le dernier coup" aria-label="Annuler le dernier coup"
+              className="rounded-xl border border-white/10 bg-black/40 px-3 py-2 text-sm hover:border-amber-400/60 transition-colors active:scale-95 disabled:opacity-30"><span aria-hidden="true">↩</span></button>
+            <button onClick={() => setShowFree(v => !v)} title="Surligner les tuiles libres" aria-label="Surligner les tuiles libres" aria-pressed={showFree}
+              className={`rounded-xl border px-3 py-2 text-sm transition-colors active:scale-95 ${showFree ? 'border-emerald-400/60 bg-emerald-400/10 text-emerald-300' : 'border-white/10 bg-black/40'}`}><span aria-hidden="true">👁</span></button>
+            <button onClick={toggleMusic} title="Musique" aria-label="Musique" aria-pressed={musicOn}
+              className={`rounded-xl border px-3 py-2 text-sm transition-colors active:scale-95 ${musicOn ? 'border-amber-400/40 bg-amber-400/10' : 'border-white/10 bg-black/40 opacity-50'}`}><span aria-hidden="true">🎵</span></button>
+            <button onClick={toggleSfx} title="Effets sonores" aria-label="Effets sonores" aria-pressed={sfxOn}
+              className={`rounded-xl border px-3 py-2 text-sm transition-colors active:scale-95 ${sfxOn ? 'border-amber-400/40 bg-amber-400/10' : 'border-white/10 bg-black/40 opacity-50'}`}><span aria-hidden="true">🔊</span></button>
+            <button onClick={toggleFullscreen} title="Plein écran" aria-label="Plein écran"
+              className="rounded-xl border border-white/10 bg-black/40 px-3 py-2 text-sm hover:border-amber-400/50 transition-colors active:scale-95"><span aria-hidden="true">⛶</span></button>
             <button onClick={() => startGame(level)} title="Recommencer"
               className="rounded-xl bg-gradient-to-br from-amber-400 to-orange-500 px-4 py-2 text-sm font-semibold text-black hover:brightness-110 transition-all active:scale-95">Nouvelle partie</button>
           </div>
