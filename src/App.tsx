@@ -410,7 +410,7 @@ export default function App() {
         </main>
 
         <footer className="pb-5 text-center text-xs text-zinc-500">
-          Créé par <span className="text-amber-400/80 font-medium">Hylst, Geoffroy</span>, avec l'aide d'une IA
+          Créé par <span className="text-amber-400/80 font-medium">Hylst, Geoffroy</span>, avec l'aide d'une IA · Graphismes générés par IA
         </footer>
 
         {showInfo && (
