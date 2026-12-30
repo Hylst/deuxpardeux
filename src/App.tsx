@@ -346,7 +346,7 @@ export default function App() {
   if (screen === 'menu') {
     return (
       <div className="min-h-screen text-white flex flex-col" style={bgStyle} onClick={() => audio.unlock()}>
-        <div className="flex-1 flex flex-col items-center justify-center px-6 py-10">
+        <main className="flex-1 flex flex-col items-center justify-center px-6 py-10">
           <div className="float-slow text-center mb-8">
             <div className="text-7xl mb-3">🀄</div>
             <h1 className="text-5xl md:text-6xl font-bold tracking-tight shimmer-text font-serif">Deux par Deux</h1>
@@ -407,7 +407,7 @@ export default function App() {
               ℹ️ Infos
             </button>
           </div>
-        </div>
+        </main>
 
         <footer className="pb-5 text-center text-xs text-zinc-500">
           Créé par <span className="text-amber-400/80 font-medium">Hylst, Geoffroy</span>, avec l'aide d'une IA
@@ -440,6 +440,7 @@ export default function App() {
     <div className="min-h-screen text-white flex flex-col overflow-hidden" style={bgStyle} onClick={() => audio.unlock()}>
       {/* Barre supérieure */}
       <header className="border-b border-white/10 bg-black/60 backdrop-blur-md z-40">
+        <h1 className="sr-only">Deux par Deux</h1>
         <div className="mx-auto flex max-w-[1400px] flex-wrap items-center justify-between gap-x-4 gap-y-2 px-4 py-2.5">
           <div className="flex items-center gap-3">
             <button onClick={() => setScreen('menu')} title="Retour au menu"
